@@ -27,17 +27,12 @@ Our [MCP server](https://www.npmjs.com/package/daeda-mcp) that syncs your HubSpo
 
 | Project | What it Does | Try It |
 |---------|-------------|--------|
-| Daeda Essentials | Powerful workflow nodes to level-up your automation game | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/daeda-essentials?utm_source=company_github_readme) |
+| Daeda Throttle | Powerful workflow nodes to level-up your automation game | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/daeda-essentials?utm_source=company_github_readme) |
 | Smart Lead & Ticket Routing | Actions to make dealing with out of office easier | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/smart-lead-ticket-routing-by-daeda?utm_source=company_github_readme) |
-| Clean Dial | Live check and format phone numbers | [Learn more](https://www.daeda.tech/projects/clean-dial?utm_source=company_github_readme) |
 | Daeda AI | Access to the latest AI models right inside your workflows | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/daeda-ai-by-daeda?utm_source=company_github_readme) |
-| Dynamic Dropdowns| Standardized dropdowns that kill data clutter | [Learn more](https://www.daeda.tech/projects/dynamic-dropdowns?utm_source=company_github_readme) |
-| Auto Associations Pro | Expanding object accociation capabilities | [Learn more](https://www.daeda.tech/projects/auto-association-pro?utm_source=company_github_readme) |
-| Daeda Notes | The best notes app for HubSpot workflows | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/daeda-notes?utm_source=company_github_readme) |
-| Association Viewer | Stop the association wild goose chase | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/daeda-association-viewer?utm_source=company_github_readme) |
+| Dynamic Dropdowns| Standardized dropdowns that kill data clutter | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/dropdowns-from-text-properties-by-daeda?utm_source=company_github_readme) |
+| Clean Dial | Live check and format phone numbers | [Learn more](https://daeda.tech/clean-dial?utm_source=company_github_readme) |
 | Snippet Power Tools | Bulk edit your HubSpot snippets and save hours of time | [Learn more](https://snippetpowertools.com/?utm_source=company_github_readme) |
-| Daeda Screenshots | Take screenshots easily in workflow automations | [Learn more](https://www.daeda.tech/projects/daeda-screenshots?utm_source=company_github_readme) |
-| Daeda Ids | Need more ways to ID your records? Daeda IDs has you covered. | [Learn more](https://www.daeda.tech/projects/daeda-ids?utm_source=company_github_readme) |
 
 ---
 ### Our Chrome Extensions
