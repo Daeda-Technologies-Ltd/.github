@@ -29,7 +29,7 @@ Our [MCP server](https://www.npmjs.com/package/daeda-mcp) that syncs your HubSpo
 |---------|-------------|--------|
 | Daeda Throttle | Powerful workflow nodes to level-up your automation game | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/daeda-essentials?utm_source=company_github_readme) |
 | Smart Lead & Ticket Routing | Actions to make dealing with out of office easier | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/smart-lead-ticket-routing-by-daeda?utm_source=company_github_readme) |
-| Daeda AI | Access to the latest AI models right inside your workflows | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/daeda-ai-by-daeda?utm_source=company_github_readme) |
+| Daeda AI | Audit, troubleshoot and build in HubSpot with AI you approves | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/daeda-ai-by-daeda?utm_source=company_github_readme) |
 | Dynamic Dropdowns| Standardized dropdowns that kill data clutter | [Marketplace](https://ecosystem.hubspot.com/marketplace/listing/dropdowns-from-text-properties-by-daeda?utm_source=company_github_readme) |
 | Clean Dial | Live check and format phone numbers | [Learn more](https://daeda.tech/clean-dial?utm_source=company_github_readme) |
 | Snippet Power Tools | Bulk edit your HubSpot snippets and save hours of time | [Learn more](https://snippetpowertools.com/?utm_source=company_github_readme) |
